@@ -11,14 +11,14 @@
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
 
-![](./mbd.png)
+![](./mss.png)
 
-# Methods for Model-based Development in Computational Engineering
+# Profile Area Modeling & Simulation Sciences @ RWTH Aachen University
 
-Our chair was founded by Professor Kowalski in August 2021. The group's research focuses on innovative methods for model-based development and decision support. This includes predictive process simulations as well as sustainable digital infrastructure and federated model and data architectures.
+TBD
 
 
-![](https://icons.getbootstrap.com/assets/icons/globe2.svg) [mbd.rwth-aachen.de](https://www.mbd.rwth-aachen.de/)
+![](https://icons.getbootstrap.com/assets/icons/globe2.svg) [mss.rwth-aachen.de](https://www.mss.rwth-aachen.de/)
 
 ## Open source research software
 
